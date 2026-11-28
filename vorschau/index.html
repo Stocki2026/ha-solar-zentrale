@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#05070f;padding:24px;font-family:system-ui}#w{max-width:900px;margin:auto}</style></head>
+<body><div id="w"></div><script type="module">
+import { demoKonfig } from "../dist/solar-zentrale.js";
+const k = document.createElement("solar-zentrale-card");
+k.setConfig(demoKonfig());
+k.hass = { states:{}, locale:{language:"de"} };
+document.getElementById("w").appendChild(k);
+</script></body></html>
