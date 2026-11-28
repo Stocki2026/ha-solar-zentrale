@@ -1,0 +1,6 @@
+{
+  "name": "Solar-Zentrale",
+  "filename": "solar-zentrale.js",
+  "render_readme": true,
+  "homeassistant": "2024.8.0"
+}
